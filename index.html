@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
+<meta charset="UTF-8">
 <title>Douglas Bradley</title>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Douglas Bradley is the creator of the Repeatable Series, practical frameworks for entrepreneurship, productivity, and leadership built around clarity, disciplined execution, and repeatable systems.">
+<meta name="description" content="Douglas Bradley is a multi-industry entrepreneur, author of the Repeatable Series, and creator of the Repeatable Operating System (RE-OS), a framework for entrepreneurship, productivity, and leadership.">
 
 <style>
 body{
@@ -94,10 +96,13 @@ body{
     display:grid;
     grid-template-columns:repeat(4, minmax(0, 1fr));
     gap:25px;
-    align-items:start;
+    align-items:stretch;
 }
 
 .book{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
     background:white;
     padding:22px;
     border-radius:12px;
@@ -108,33 +113,30 @@ body{
 
 .book img{
     width:100%;
+    aspect-ratio:2 / 3;
+    object-fit:contain;
     border-radius:8px;
 }
 
 .book h3{
     font-size:24px;
     margin-top:20px;
+    margin-bottom:10px;
 }
 
 .book p{
+    width:100%;
     line-height:1.6;
     text-align:left;
 }
 
-.badge{
-    display:inline-block;
-    background:#f5c542;
-    color:#222;
-    padding:6px 12px;
-    border-radius:999px;
-    font-weight:bold;
-    font-size:14px;
-    margin-bottom:12px;
+.book-actions{
+    margin-top:auto;
+    padding-top:15px;
 }
 
 .button{
     display:inline-block;
-    margin-top:15px;
     padding:12px 24px;
     background:#0f5fff;
     color:white;
@@ -148,22 +150,55 @@ body{
     opacity:.9;
 }
 
-.button.secondary{
-    background:#555;
+.framework{
+    max-width:1000px;
+    margin:auto;
+    background:white;
+    border-radius:12px;
+    padding:35px 25px;
+    text-align:center;
+    box-sizing:border-box;
+}
+
+.framework h2{
+    margin-top:0;
+}
+
+.framework p{
+    max-width:800px;
+    margin:20px auto 30px;
+    font-size:18px;
+    line-height:1.7;
+    color:#444;
+    text-align:left;
+}
+
+.framework img{
+    display:block;
+    width:100%;
+    max-width:750px;
+    height:auto;
+    margin:auto;
+    border-radius:10px;
+    box-shadow:0 2px 12px rgba(0,0,0,.12);
 }
 
 .about{
+    max-width:1000px;
+    margin:auto;
     background:white;
     border-radius:12px;
     padding:30px;
     line-height:1.8;
     font-size:18px;
+    box-sizing:border-box;
 }
 
 footer{
     text-align:center;
-    padding:40px;
+    padding:40px 20px;
     color:#666;
+    overflow-wrap:anywhere;
 }
 
 @media (max-width:1100px){
@@ -193,8 +228,31 @@ footer{
         padding:40px 16px;
     }
 
+    .section h2{
+        font-size:28px;
+    }
+
     .books{
         grid-template-columns:1fr;
+    }
+
+    .book{
+        max-width:400px;
+        width:100%;
+        margin:auto;
+    }
+
+    .framework{
+        padding:25px 16px;
+    }
+
+    .framework p{
+        font-size:17px;
+    }
+
+    .about{
+        padding:25px 20px;
+        font-size:17px;
     }
 }
 </style>
@@ -207,6 +265,8 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
 </head>
 
 <body>
+
+<!-- HERO -->
 
 <div class="hero">
 
@@ -224,13 +284,19 @@ Lessons on building businesses, teams, and personal operating systems that produ
 
 </div>
 
+<!-- LOGO DIVIDER -->
+
 <div class="banner">
+
 <img src="IMG_4301.jpeg" alt="Repeatable Series logo divider">
+
 </div>
+
+<!-- REPEATABLE SERIES -->
 
 <div class="series-showcase">
 
-<img src="IMG_3407.jpeg" alt="The Repeatable Series featuring Repeatable Entrepreneur, Repeatable Productivity, and Repeatable Leader">
+<img src="image0.jpeg" alt="The Repeatable Series featuring Repeatable Entrepreneur, Repeatable Productivity, and Repeatable Leader">
 
 <div class="series-description">
 
@@ -246,6 +312,8 @@ Together, the series forms a complete operating framework for anyone who wants t
 
 </div>
 
+<!-- BOOKS AND FRAMEWORKS -->
+
 <div class="section">
 
 <h2>Books &amp; Frameworks</h2>
@@ -256,9 +324,7 @@ Together, the series forms a complete operating framework for anyone who wants t
 
 <div class="book">
 
-<span class="badge">Coming Soon</span>
-
-<img src="IMG_4298.jpeg" alt="Repeatable Leader book cover">
+<img src="IMG_4298.jpeg" alt="Repeatable Leader: Build Teams That Win Again and Again book cover">
 
 <h3>Repeatable Leader</h3>
 
@@ -270,9 +336,17 @@ Together, the series forms a complete operating framework for anyone who wants t
 This book reveals how to lead through structure—how to install a leadership operating system that produces consistent results across teams, industries, and conditions. It’s not about being the hero; it’s about building leaders who lead the same way you do.
 </p>
 
-<span class="button secondary" aria-label="Repeatable Leader coming soon">
-Coming Soon
-</span>
+<div class="book-actions">
+
+<a class="button"
+href="https://a.co/d/02S71Vc9"
+target="_blank"
+rel="noopener noreferrer"
+aria-label="Buy Repeatable Leader on Amazon">
+Buy on Amazon
+</a>
+
+</div>
 
 </div>
 
@@ -296,12 +370,17 @@ The <strong>3-2-1 TODAY! Method</strong> helps individuals focus on what matters
 Whether you're leading a business, managing a team, or pursuing personal goals, this book provides a daily operating system for getting the right things done.
 </p>
 
+<div class="book-actions">
+
 <a class="button"
 href="https://a.co/d/07tfNvrE"
 target="_blank"
-rel="noopener noreferrer">
+rel="noopener noreferrer"
+aria-label="Buy Repeatable Productivity on Amazon">
 Buy on Amazon
 </a>
+
+</div>
 
 </div>
 
@@ -325,12 +404,17 @@ Drawing from real-world experience building software companies, hospitality bran
 Learn how to create systems that build clarity, ownership, momentum, and long-term growth—whether you're an entrepreneur, leader, or innovator inside an existing organization.
 </p>
 
+<div class="book-actions">
+
 <a class="button"
 href="https://www.amazon.com/dp/B0H1NHYMVW"
 target="_blank"
-rel="noopener noreferrer">
+rel="noopener noreferrer"
+aria-label="Buy Repeatable Entrepreneur on Amazon">
 Buy on Amazon
 </a>
+
+</div>
 
 </div>
 
@@ -354,10 +438,13 @@ Through strategic planning, operational discipline, and a relentless focus on gu
 Includes downloadable spreadsheets, menus, recipes, operational forms, and real-world tools used to build and operate the business.
 </p>
 
+<div class="book-actions">
+
 <a class="button"
 href="https://www.amazon.com/dp/B0GQNZ7B2K"
 target="_blank"
-rel="noopener noreferrer">
+rel="noopener noreferrer"
+aria-label="Buy Taking It To The End Zone on Amazon">
 Buy on Amazon
 </a>
 
@@ -367,6 +454,30 @@ Buy on Amazon
 
 </div>
 
+</div>
+
+<!-- THE REPEATABLE OPERATING SYSTEM -->
+
+<div class="section">
+
+<div class="framework">
+
+<h2>The Repeatable Operating System (RE-OS)</h2>
+
+<p>
+Building an enduring organization requires more than a great idea, individual productivity, or strong leadership alone. The Repeatable Operating System (RE-OS) integrates all three disciplines into a unified framework: building the systems, creating the execution engine, and developing the people who sustain success. Together, they create an organization that continues to perform, grow, and lead beyond its founder.
+</p>
+
+<img src="image1.jpeg"
+alt="The Repeatable Operating System: A blueprint for enduring organizations integrating entrepreneurship, productivity, and leadership into a consistent operating framework."
+loading="lazy">
+
+</div>
+
+</div>
+
+<!-- ABOUT DOUGLAS BRADLEY -->
+
 <div class="section">
 
 <div class="about">
@@ -374,24 +485,26 @@ Buy on Amazon
 <h2>About Douglas Bradley</h2>
 
 <p>
-Douglas Bradley is a <strong>Repeatable Entrepreneur</strong> whose career spans software, hospitality, consulting, and real estate — four industries, four different business models, and one unifying operating system.
+Douglas Bradley is a multi-industry entrepreneur and creator of the <strong>Repeatable Operating System (RE-OS)</strong> — a framework for building organizations that win with clarity, structure, and consistency. Over three decades, he has founded and led companies across software, hospitality, consulting, and real estate, demonstrating that systems, not personality, create sustainable success.
 </p>
 
 <p>
-He began his entrepreneurial journey in 1997 when he founded Dynatron Software, a business-intelligence company that grew from a two-person startup into a nationwide SaaS provider serving thousands of automotive dealerships. Over nineteen years, he designed the company's product architecture, built its distributor network, and led it through multiple pivots before selling the business in 2016.
+In 1997, Bradley founded Dynatron Software, growing it from a two-person startup into a nationwide SaaS provider serving thousands of automotive dealerships before selling the business in 2016. He subsequently applied his systems-driven approach to hospitality, transforming four independent restaurants into the End Zone Bar &amp; Grill brand, and to real estate through DBRB Homes.
 </p>
 
 <p>
-After exiting software, Bradley shifted into hospitality, acquiring and transforming four underperforming bar and grill locations into the End Zone Bar &amp; Grill brand. Operating the restaurants remotely from Florida, he built centralized systems for leadership, financial oversight, and operations.
+He is the author of the <strong>Repeatable Series</strong> — <em>Repeatable Entrepreneur, Repeatable Productivity,</em> and <em>Repeatable Leader</em> — a three-book operating system for building businesses that scale with rhythm, standards, and leadership that outlives the founder.
 </p>
 
 <p>
-During the same period, he launched DBRB Homes, a real-estate investment division focused on acquiring and rehabilitating rental properties. Across every venture, his approach remained consistent: clarity over chaos, systems over improvisation, judgment over emotion, and repeatability over one-time wins.
+Bradley writes, teaches, and mentors leaders who want to build organizations that run on architecture instead of luck. He lives in Indialantic, Florida, with his wife and business partner, Rachel.
 </p>
 
 </div>
 
 </div>
+
+<!-- FOOTER -->
 
 <footer>
 
